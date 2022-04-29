@@ -1,8 +1,11 @@
-##  About caffe 🍦
+#  About caffe 🍦
 <img src="https://cdn.pixabay.com/photo/2015/06/24/01/15/coffee-819362_1280.jpg" width="40%" height="30%" title="px(픽셀) 크기 설정" alt=""></img>
 ----------------------------
 시험기간에 많이 지치셨나요?  
-카페에 오셔서 기분전환도 하면서 마음껏 즐겨보세요!  
+카페에 오셔서 기분전환도 하면서 마음껏 즐겨보세요! 
+
+### 목차
+
 
 
 
