@@ -20,6 +20,10 @@
 * [협업 컨벤션](https://github.com/TeamProjectCF/CaffeCRUD/wiki/협업-컨벤션)
 * [프로젝트 참여자](https://github.com/TeamProjectCF/CaffeCRUD/wiki/프로젝트-참여자)
 
+Who Are we  
+1. 송예지(21)
+2. 서은주(21)
+
 
 
 
