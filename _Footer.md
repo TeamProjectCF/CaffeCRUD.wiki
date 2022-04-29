@@ -13,6 +13,8 @@
 * [기술 상세](https://github.com/TeamProjectCF/CaffeCRUD/wiki/기술-상세)
 
 2. 디자인
+* [BI](https://github.com/TeamProjectCF/CaffeCRUD/wiki/BI)
+
 
 
 
