@@ -18,6 +18,7 @@
 3. 협업
 * [개발일지](https://github.com/TeamProjectCF/CaffeCRUD/wiki/개발-일지)  
 * [협업 컨벤션](https://github.com/TeamProjectCF/CaffeCRUD/wiki/협업-컨벤션)
+* [프로젝트 참여자](https://github.com/TeamProjectCF/CaffeCRUD/wiki/프로젝트-참여자)
 
 
 
