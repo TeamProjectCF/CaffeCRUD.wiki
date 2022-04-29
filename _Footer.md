@@ -14,6 +14,7 @@
 
 2. 디자인
 * [BI](https://github.com/TeamProjectCF/CaffeCRUD/wiki/BI)
+* [개발일지](https://github.com/TeamProjectCF/CaffeCRUD/wiki/개발-일지)
 
 
 
