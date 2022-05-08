@@ -4,7 +4,7 @@
 * [서비스 상세](https://github.com/TeamProjectCF/CaffeCRUD/wiki/서비스-상세)
 * [사용 가이드](https://github.com/TeamProjectCF/CaffeCRUD/wiki/사용-가이드)
 * [기술 상세](https://github.com/TeamProjectCF/CaffeCRUD/wiki/기술-상세)
-* [함수기능](https://github.com/TeamProjectCF/CaffeCRUD/wiki/함수-기능)
+* [함수기능](https://github.com/TeamProjectCF/CaffeCRUD/wiki/함수기능)
 
 2. 디자인
 * [BI](https://github.com/TeamProjectCF/CaffeCRUD/wiki/BI)
