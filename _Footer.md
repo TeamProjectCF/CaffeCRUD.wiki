@@ -10,7 +10,7 @@
 1. 서비스 
 * [서비스 상세](https://github.com/TeamProjectCF/CaffeCRUD/wiki/서비스-상세)
 * [사용 가이드](https://github.com/TeamProjectCF/CaffeCRUD/wiki/사용-가이드)
-* [기술 상세](https://github.com/TeamProjectCF/CaffeCRUD/wiki/기술-상세)
+* [기술 상세](https://github.com/TeamProjectCF/CaffeCRUD/wiki/%EA%B8%B0%EC%88%A0-%EC%83%81%EC%84%B8(%ED%95%A8%EC%88%98%EA%B8%B0%EB%8A%A5)
 
 2. 디자인
 * [BI](https://github.com/TeamProjectCF/CaffeCRUD/wiki/BI)
